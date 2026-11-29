@@ -4,7 +4,7 @@ import random
 import math
 
 # --- CONFIGURATION ---
-BIRTHDAY_NAME = "Joyena Islam"
+BIRTHDAY_NAME = "Naky"
 FPS = 30
 FRAME_DELAY = 1000 // FPS
 
